@@ -1,0 +1,20 @@
+1. Настройка имени и почты (введите по очереди в терминал VS Code):
+git config --global user.name "Maxim Chagylov"
+git config --global user.email "chagylov@example.com"
+
+2. Инициализация репозитория и загрузка Program.cs в ветку master:
+git init
+git branch -M master
+git add Program.cs
+git commit -m "Добавлен исходный код проекта Команда разработчиков"
+git remote add origin ВСТАВЬТЕ_ССЫЛКУ_НА_ВАШ_GITHUB
+git push -u origin master
+
+3. Создание ветки dev и отправка файла readme.md:
+git checkout -b dev
+git add readme.md
+git commit -m "Добавлено описание проекта в readme.md"
+git push -u origin dev
+
+4. Вывод графика коммитов для скриншота:
+git log --all --graph --oneline
